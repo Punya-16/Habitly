@@ -123,3 +123,19 @@ button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
   .stats { grid-template-columns: repeat(3, 1fr); }
   .habits { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 }
+
+/* Week 2 */
+.quote { font-style: italic; border-left: 4px solid var(--teal); text-align: left; }
+.quote-author { font-style: normal; font-weight: 600; font-size: 0.875rem; margin-top: var(--space-1); }
+.add-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-2); text-align: left; }
+.add-form label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; font-size: 0.875rem; }
+.add-form .grow { flex: 1 1 200px; }
+.add-form input { padding: var(--space-1) var(--space-2); min-height: 48px; border: 1px solid #CBD5E1; border-radius: var(--space-1); font: 400 1rem var(--font); }
+#habit-emoji { width: 72px; text-align: center; }
+.add-form button { width: auto; margin: 0; padding: 0 var(--space-3); }
+.habit.done { border-top: 4px solid var(--teal); }
+.habit.done button { background: var(--white); color: var(--navy); }
+.habit.done button:hover { background: var(--navy); color: var(--white); }
+.btn-delete { background: transparent; border-color: #CBD5E1; color: var(--navy); min-height: 40px; margin-top: 0; font-size: 0.875rem; }
+.btn-delete:hover { background: #FEE2E2; border-color: #DC2626; color: #991B1B; }
+.empty { text-align: center; padding: var(--space-3); }
